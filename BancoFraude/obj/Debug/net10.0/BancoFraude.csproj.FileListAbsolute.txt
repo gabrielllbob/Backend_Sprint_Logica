@@ -1,0 +1,14 @@
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\bin\Debug\net10.0\BancoFraude.exe
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\bin\Debug\net10.0\BancoFraude.deps.json
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\bin\Debug\net10.0\BancoFraude.runtimeconfig.json
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\bin\Debug\net10.0\BancoFraude.dll
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\bin\Debug\net10.0\BancoFraude.pdb
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.AssemblyInfoInputs.cache
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.AssemblyInfo.cs
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.csproj.CoreCompileInputs.cache
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.dll
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\refint\BancoFraude.dll
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.pdb
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\BancoFraude.genruntimeconfig.cache
+C:\Users\025.038500\source\repos\BancoFraude\BancoFraude\obj\Debug\net10.0\ref\BancoFraude.dll
